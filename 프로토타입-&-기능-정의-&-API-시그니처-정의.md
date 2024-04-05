@@ -1,7 +1,5 @@
 ## 1️⃣ 로그인 화면
-
-![01_로그인 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/3f331ad5-465b-40ca-b2ba-ba47b1d70669/01_%EB%A1%9C%EA%B7%B8%EC%9D%B8_%ED%99%94%EB%A9%B4.jpg)
-
+![01_로그인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/29e3908a-0a70-4f45-8e2a-9dd85a023145)
 ### 기능 정의
 
 - 아이디, 비밀번호 조합으로 로그인

@@ -1,5 +1,5 @@
 ## 프로토타입만 보기
-[프로토타입](https://ovenapp.io/project/FB6A6IfhhAefmu0APqO4OGrZVT40nWPr#BkLpL)
+[프로토타입 링크](https://ovenapp.io/project/FB6A6IfhhAefmu0APqO4OGrZVT40nWPr#BkLpL)
 
 ## 1️⃣ 로그인 화면
 ![01_로그인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/29e3908a-0a70-4f45-8e2a-9dd85a023145)

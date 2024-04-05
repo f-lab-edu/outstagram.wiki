@@ -1,3 +1,6 @@
+## 프로토타입만 보기
+[프로토타입](https://ovenapp.io/project/FB6A6IfhhAefmu0APqO4OGrZVT40nWPr#BkLpL)
+
 ## 1️⃣ 로그인 화면
 ![01_로그인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/29e3908a-0a70-4f45-8e2a-9dd85a023145)
 ### 기능 정의
@@ -12,8 +15,7 @@
     
 
 ## 2️⃣ 회원 가입 화면
-
-![2_회원 가입 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/cd90d3e0-62ac-4c5c-912a-cd94a7ebdfc9/2_%ED%9A%8C%EC%9B%90_%EA%B0%80%EC%9E%85_%ED%99%94%EB%A9%B4.jpg)
+![2_회원 가입 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/1649f8c1-80d5-409d-8338-e4e6ebb1c41b)
 
 ### 기능 정의
 
@@ -33,8 +35,7 @@
     
 
 ## 3️⃣ 메인 화면
-
-![03_메인 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/1db3fe78-d8e3-4f35-9256-62bd98223f2b/03_%EB%A9%94%EC%9D%B8_%ED%99%94%EB%A9%B4.jpg)
+![03_메인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/6d695e9e-3d03-4c72-b89e-6bac4ba68f02)
 
 ### 기능 정의
 
@@ -61,8 +62,7 @@
     
 
 ## 4️⃣ 게시물 상세 화면
-
-![04_게시물 상세 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/e2987bc9-b8e7-46b8-b2fb-e3f9fbd2b6e3/04_%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%83%81%EC%84%B8_%ED%99%94%EB%A9%B4.jpg)
+![04_게시물 상세 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/da0ce012-4273-48a2-9593-c427573b039b)
 
 ### 기능 정의
 
@@ -105,8 +105,7 @@
     
 
 ## 5️⃣ 게시물 수정 화면
-
-![05_게시물 수정 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/5645a798-79fb-41b9-8da5-aac989e92514/05_%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%88%98%EC%A0%95_%ED%99%94%EB%A9%B4.jpg)
+![05_게시물 수정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/80802bdf-1a32-46af-95b5-8613451d6679)
 
 ### 기능 정의
 
@@ -126,8 +125,7 @@
     
 
 ## 6️⃣ 게시물 삭제 화면
-
-![06_게시글 삭제 팝업 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/6752383d-31de-4fb7-8f67-835eee4e41e4/06_%EA%B2%8C%EC%8B%9C%EA%B8%80_%EC%82%AD%EC%A0%9C_%ED%8C%9D%EC%97%85_%ED%99%94%EB%A9%B4.jpg)
+![06_게시글 삭제 팝업 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/2771d1b9-f1cf-4eda-9652-5808549e2526)
 
 ### 기능 정의
 
@@ -141,8 +139,7 @@
     
 
 ## 7️⃣ 게시물 작성 화면
-
-![07_게시물 추가 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/c0ad883c-84b6-48a5-a907-3961b60b92f4/07_%EA%B2%8C%EC%8B%9C%EB%AC%BC_%EC%B6%94%EA%B0%80_%ED%99%94%EB%A9%B4.jpg)
+![07_게시물 추가 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/eb4f5409-3e1f-481f-9760-4d3340654ea3)
 
 ### 기능 정의
 
@@ -159,8 +156,7 @@
     
 
 ## 8️⃣ 프로필 - 나의 게시물 화면
-
-![08_프로필 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/18dbce86-1eaa-4a51-998a-28f8446a75d4/08_%ED%94%84%EB%A1%9C%ED%95%84_%ED%99%94%EB%A9%B4.jpg)
+![08_프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/84c4197c-7ffe-468a-9b9f-a57ef522d9ef)
 
 ### 기능 정의
 
@@ -184,8 +180,7 @@
     - 둘 중 뭐가 맞는지 모르겠습니다!
 
 ## 9️⃣ 프로필 - 북마크한 게시물 화면
-
-![09_북마크한 게시물 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/b7880d9e-4308-4919-8a6c-fc92c12ae28a/09_%EB%B6%81%EB%A7%88%ED%81%AC%ED%95%9C_%EA%B2%8C%EC%8B%9C%EB%AC%BC_%ED%99%94%EB%A9%B4.jpg)
+![09_북마크한 게시물 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/ba5c5969-ca18-4ca2-809f-a324aeb5548a)
 
 ### 기능 정의
 
@@ -199,8 +194,7 @@
     - 둘 중 뭐가 맞는건지 모르겠슴다!
 
 ## 🔟 내 정보 수정 검증 화면
-
-![10_내 정보 수정 검증 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/ea69baab-714c-4ccf-b3a3-ec891f9af5df/10_%EB%82%B4_%EC%A0%95%EB%B3%B4_%EC%88%98%EC%A0%95_%EA%B2%80%EC%A6%9D_%ED%99%94%EB%A9%B4.jpg)
+![10_내 정보 수정 검증 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/d464b451-936a-41f8-b9bd-d96737a5bf3a)
 
 ### 기능 정의
 
@@ -214,8 +208,7 @@
     
 
 ## 1️⃣1️⃣ 내 정보 수정 화면
-
-![11_내 정보 수정 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/5096c2e6-ce82-4566-953c-331e23045acb/11_%EB%82%B4_%EC%A0%95%EB%B3%B4_%EC%88%98%EC%A0%95_%ED%99%94%EB%A9%B4.jpg)
+![11_내 정보 수정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/65779fd2-5db1-4c3a-a0d2-edb052cb37f4)
 
 ### 기능 정의
 
@@ -236,8 +229,7 @@
     
 
 ## 1️⃣2️⃣ 알림 화면
-
-![12_알림 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/4a502d3e-0823-4c20-9f80-b30a98cd121b/12_%EC%95%8C%EB%A6%BC_%ED%99%94%EB%A9%B4.jpg)
+![12_알림 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/021a0508-bca1-4e97-ab19-9bb8f38d49f7)
 
 ### 기능 정의
 
@@ -261,8 +253,7 @@
         
 
 ## 1️⃣3️⃣ 팔로워 화면
-
-![13_팔로워 목록 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/5930918c-b61d-4209-8aba-008bc08d0c0f/13_%ED%8C%94%EB%A1%9C%EC%9B%8C_%EB%AA%A9%EB%A1%9D_%ED%99%94%EB%A9%B4.jpg)
+![13_팔로워 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/93ff6585-4eec-4291-947c-a84d2ba05c58)
 
 ### 기능 정의
 
@@ -282,8 +273,7 @@
     
 
 ## 1️⃣4️⃣ 팔로우 화면
-
-![14_팔로우 목록 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/ae6ee9fa-410a-4b9c-a5c5-722858575512/14_%ED%8C%94%EB%A1%9C%EC%9A%B0_%EB%AA%A9%EB%A1%9D_%ED%99%94%EB%A9%B4.jpg)
+![14_팔로우 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/c04d010c-d02b-4e82-8b78-4a5949a1c9b0)
 
 ### 기능 정의
 
@@ -302,8 +292,7 @@
     
 
 ## 1️⃣5️⃣ 다른 유저 프로필 화면
-
-![16_다른 유저 프로필 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/22c7bd1d-22f9-4011-8313-0675ddeee2ae/16_%EB%8B%A4%EB%A5%B8_%EC%9C%A0%EC%A0%80_%ED%94%84%EB%A1%9C%ED%95%84_%ED%99%94%EB%A9%B4.jpg)
+![15_다른 유저 프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/7bcc5119-aa47-43fd-bd1f-c305a7e74f21)
 
 ### 기능 정의
 
@@ -324,8 +313,7 @@
     
 
 ## 1️⃣6️⃣ 설정 화면
-
-![16_설정 화면.jpg](https://prod-files-secure.s3.us-west-2.amazonaws.com/b75d8156-d04b-419f-9786-54ee30967d75/6d54b028-6516-4b9b-81c1-1c8e82657c1d/16_%EC%84%A4%EC%A0%95_%ED%99%94%EB%A9%B4.jpg)
+![16_설정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/840f2ef0-0f77-4944-bd79-1f7c903deb38)
 
 ### 기능 정의
 

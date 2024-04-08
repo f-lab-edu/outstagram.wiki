@@ -207,7 +207,7 @@
 
 
 ## 1️⃣1️⃣ 내 정보 수정 검증 화면
-![10_내 정보 수정 검증 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/d464b451-936a-41f8-b9bd-d96737a5bf3a)
+![11_내 정보 수정 검증 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/d464b451-936a-41f8-b9bd-d96737a5bf3a)
 
 ### 기능 정의
 
@@ -221,7 +221,7 @@
     
 
 ## 1️⃣2️⃣ 내 정보 수정 화면
-![11_내 정보 수정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/65779fd2-5db1-4c3a-a0d2-edb052cb37f4)
+![12_내 정보 수정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/65779fd2-5db1-4c3a-a0d2-edb052cb37f4)
 
 ### 기능 정의
 
@@ -258,7 +258,7 @@
     `GET /notifications`
     
 - 해당 알림 클릭 시
-    `PATCH /notifications/{notification_id}
+    `PATCH /notifications/{notification_id}/read` -> read는 동사인데 URL에 넣으면 restful 하지 않은거 같은데...
     - 게시물 좋아요, 댓글 알림
         
         `GET /posts/{postId}`
@@ -268,10 +268,10 @@
         `GET /followers`
 
 - 모두 읽음 처리
-    `PATCH /notifications
+    `PATCH /notifications/readall` -> readall도  동사인데 URL에 넣으면 restful 하지 않은거 같은데...
 
 ## 1️⃣4️⃣ 팔로워 화면
-![13_팔로워 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/93ff6585-4eec-4291-947c-a84d2ba05c58)
+![14_팔로워 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/93ff6585-4eec-4291-947c-a84d2ba05c58)
 
 ### 기능 정의
 

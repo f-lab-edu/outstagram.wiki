@@ -1,5 +1,7 @@
 ![drawSQL-image-export-2024-04-08](https://github.com/f-lab-edu/outstagram/assets/123347183/14b47772-366a-49fd-a4a2-56a73651b3a2)
 
+https://drawsql.app/teams/outstagram/diagrams/outstagram/embed
+
 # 1. follow 관계 설계
 - 팔로우 관계 구현 시, (from_id + to_id)의 조합을 복합 키로하는 follow 테이블을 통해 구현
 

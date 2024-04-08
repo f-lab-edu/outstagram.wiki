@@ -35,7 +35,7 @@
     
 
 ## 3️⃣ 메인 화면
-![03_메인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/6d695e9e-3d03-4c72-b89e-6bac4ba68f02)
+![03_메인 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/eaeed612-ae2a-4b57-b021-7738fbdd61a5)
 
 ### 기능 정의
 
@@ -156,7 +156,7 @@
     
 
 ## 8️⃣ 프로필 - 나의 게시물 화면
-![08_프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/84c4197c-7ffe-468a-9b9f-a57ef522d9ef)
+![08_프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/a0908c48-1d9e-4e2b-bcb4-beda7555a1d2)
 
 ### 기능 정의
 
@@ -180,7 +180,7 @@
     - 둘 중 뭐가 맞는지 모르겠습니다!
 
 ## 9️⃣ 프로필 - 북마크한 게시물 화면
-![09_북마크한 게시물 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/ba5c5969-ca18-4ca2-809f-a324aeb5548a)
+![09_북마크한 게시물 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/f6f5f363-6a04-4694-ace6-8a1e4fc28289)
 
 ### 기능 정의
 
@@ -193,7 +193,20 @@
     - `GET /profile/bookmarks`
     - 둘 중 뭐가 맞는건지 모르겠슴다!
 
-## 🔟 내 정보 수정 검증 화면
+## 🔟 좋아요한 게시물 화면
+![10_좋아요한 게시물 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/4fd34e0e-2a9c-4562-bd74-437cf7c840ac)
+
+### 기능 정의
+
+- 내가 좋아요 누른 게시물 목록 보여주기
+
+### API
+
+- 내가 좋아요 누른 게시물 목록 가져오기
+    `GET /likes`
+
+
+## 1️⃣1️⃣ 내 정보 수정 검증 화면
 ![10_내 정보 수정 검증 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/d464b451-936a-41f8-b9bd-d96737a5bf3a)
 
 ### 기능 정의
@@ -207,7 +220,7 @@
     `POST /sessions/verification`
     
 
-## 1️⃣1️⃣ 내 정보 수정 화면
+## 1️⃣2️⃣ 내 정보 수정 화면
 ![11_내 정보 수정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/65779fd2-5db1-4c3a-a0d2-edb052cb37f4)
 
 ### 기능 정의
@@ -228,12 +241,14 @@
     `PATCH /profile`
     
 
-## 1️⃣2️⃣ 알림 화면
-![12_알림 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/021a0508-bca1-4e97-ab19-9bb8f38d49f7)
+## 1️⃣3️⃣ 알림 화면
+![13_알림 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/ab0ee6d9-b752-4f62-8ae1-ec9dfd522eeb)
 
 ### 기능 정의
 
 - 본인의 게시물에 좋아요 눌리거나 댓글이 달리거나 누군가가 본인을 팔로우할 때 유저에게 알림 메시지 전송
+- 해당 알림 클릭 하면 읽은걸로 간주
+- 모두 읽음 버튼을 통해 모든 알림 읽음 처리 
 - 최신 순으로 정렬
 
 ### API
@@ -243,6 +258,7 @@
     `GET /notifications`
     
 - 해당 알림 클릭 시
+    `PATCH /notifications/{notification_id}
     - 게시물 좋아요, 댓글 알림
         
         `GET /posts/{postId}`
@@ -250,9 +266,11 @@
     - 팔로우 알림 클릭 시
         
         `GET /followers`
-        
 
-## 1️⃣3️⃣ 팔로워 화면
+- 모두 읽음 처리
+    `PATCH /notifications
+
+## 1️⃣4️⃣ 팔로워 화면
 ![13_팔로워 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/93ff6585-4eec-4291-947c-a84d2ba05c58)
 
 ### 기능 정의
@@ -272,8 +290,8 @@
     `DELETE /follwers/{follwerId}`
     
 
-## 1️⃣4️⃣ 팔로우 화면
-![14_팔로우 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/c04d010c-d02b-4e82-8b78-4a5949a1c9b0)
+## 1️⃣5️⃣ 팔로우 화면
+![15_팔로우 목록 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/c04d010c-d02b-4e82-8b78-4a5949a1c9b0)
 
 ### 기능 정의
 
@@ -291,8 +309,8 @@
     `DELETE /followings/{followingId}`
     
 
-## 1️⃣5️⃣ 다른 유저 프로필 화면
-![15_다른 유저 프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/7bcc5119-aa47-43fd-bd1f-c305a7e74f21)
+## 1️⃣6️⃣ 다른 유저 프로필 화면
+![16_다른 유저 프로필 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/7bcc5119-aa47-43fd-bd1f-c305a7e74f21)
 
 ### 기능 정의
 
@@ -312,8 +330,8 @@
     `GET /users/{userId}/posts`
     
 
-## 1️⃣6️⃣ 설정 화면
-![16_설정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/840f2ef0-0f77-4944-bd79-1f7c903deb38)
+## 1️⃣7️⃣ 설정 화면
+![17_설정 화면](https://github.com/f-lab-edu/outstagram/assets/123347183/840f2ef0-0f77-4944-bd79-1f7c903deb38)
 
 ### 기능 정의
 

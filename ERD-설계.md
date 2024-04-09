@@ -25,4 +25,12 @@ https://drawsql.app/teams/outstagram/diagrams/outstagram/embed
 - 이것 또한, 비정규화된 상태임으로 해결하기 위해 각 상태에 맞는 테이블로 분리하자
 
 ### 3. post_noti, follow_noti 2개의 table로 구분
+![image](https://github.com/f-lab-edu/outstagram/assets/123347183/6f148ce6-853a-46f3-b090-30c88c948241)
 - 결국 2가지 테이블로 분리함을 통해 SRP 준수, 정규화 준수했다.
+
+### 4. 하나의 notification table로 구성하는게 더 좋다
+![image](https://github.com/f-lab-edu/outstagram/assets/123347183/2a7e7cef-e8b8-4e00-9262-1de554178914)
+
+이유 2가지
+1. 알림 데이터를 가져오려면 결국 notification -> post_notification까지 조회해서 데이터를 가져와야 함 (notification에서 target의 type을 보고 post_noti or user_noti 테이블에서 데이터 가져올 수 있음. 즉, 쿼리를 2번 날려야 함
+2. 추후에 type이 추가된다면 테이블을 하나 또 생성해야 함

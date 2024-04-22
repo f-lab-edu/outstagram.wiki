@@ -1,5 +1,5 @@
 
-![ERD 2차](https://github.com/f-lab-edu/outstagram/assets/123347183/e8647989-6b25-4575-bc11-b8fac93f6e6b)
+![drawSQL-image-export-2024-04-22](https://github.com/f-lab-edu/outstagram/assets/123347183/45da5dee-c6d3-490a-b6f8-0ee82935b9bc)
 
 https://drawsql.app/teams/outstagram/diagrams/outstagram/embed
 
